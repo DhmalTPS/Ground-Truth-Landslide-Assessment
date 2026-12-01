@@ -21,3 +21,5 @@ __pycache__/
 *.pyc
 # local planning notes
 OVERNIGHT_PLAN.md
+# local course material (presentation video, paper drafts)
+share/

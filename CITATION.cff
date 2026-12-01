@@ -17,6 +17,8 @@ keywords:
   - geotechnical engineering
   - DINOv2
   - field app
+license: MIT
+version: "1.0"
 date-released: "2026-11-22"
 references:
   - type: article

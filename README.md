@@ -79,6 +79,7 @@ phone's hotspot (this works in the field without internet). To reach it from any
 | `research_notes.md` | literature background and early findings; paper links in `papers/README.md` |
 | `labeling_guide.md` | how photos were labelled (also the AI annotator's instructions) |
 | `design.md` | the original plan from before the build (history only) |
+| `LICENSE` | MIT licence for the code (dataset photos keep their own licences, see `data/credits.csv`) |
 | `CITATION.cff` | how to cite the code and dataset (GitHub shows it as "Cite this repository") |
 
 ## Using the app
